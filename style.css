@@ -3,15 +3,16 @@
    1. CSS VARIABLES
 ================================= */
 
-:root {
-    --primary-color: #a8196f;
-    --secondary-color: #4d148b;
-    --background-color: #0f1020;
-    --card-color: #191a30;
-    --text-color: #ffffff;
-    --muted-color: #b8b8c9;
+:root :root {
+    --primary-color: #4d148b;
+    --secondary-color: #a8196f;
+    --background-color: #fafafc;
+    --card-color: #ffffff;
+    --text-color: #202033;
+    --muted-color: #666678;
     --font-family: Arial, sans-serif;
 }
+
 
 /* =================================
    2. GENERAL STYLING
@@ -27,7 +28,7 @@ html {
     scroll-behavior: smooth;
 }
 
-body {
+body{
     font-family: var(--font-family);
     background: var(--background-color);
     color: var(--text-color);
@@ -135,9 +136,7 @@ nav ul a:hover {
 ================================= */
 
 #projects {
-    padding: 80px 8%;
-    text-align: center;
-    background: #141528;
+    background: #f0edf5;
 }
 
 #projects h2 {
