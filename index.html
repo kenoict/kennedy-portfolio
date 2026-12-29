@@ -11,17 +11,30 @@
 <body>
 
     <!-- Header -->
-    <header>
-        <nav>
-            <h2>Kennedy<span>.</span></h2>
+   
+<header>
+    <nav id="navbar">
 
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+        <h2>Kennedy<span>.</span></h2>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+            ☰
+        </button>
+
+        <ul id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
 
     <!-- Main Content -->
     <main>
@@ -46,45 +59,40 @@
         </section>
 
         <!-- Projects Section -->
-        <section id="projects">
-            <h2>My Projects</h2>
+        
+<section id="projects">
 
-            <div class="project-container">
+    <h2>My Projects</h2>
 
-                <article class="project-card">
-                    <h3>Calculator Application</h3>
-                    <p>
-                        A functional calculator application
-                        demonstrating programming and logical
-                        problem-solving skills.
-                    </p>
-                    <a href="https://calculator-lhwwg5d5i-kenoict.vercel.app/"
-                       target="_blank">View Project</a>
-                </article>
+    <p class="section-description">
+        Here are some of the projects I have worked on
+        while developing my software engineering skills.
+    </p>
 
-                <article class="project-card">
-                    <h3>E-Commerce Website</h3>
-                    <p>
-                        A Django-based e-commerce application
-                        developed to demonstrate backend and
-                        web development skills.
-                    </p>
-                    <a href="https://github.com/kenoict/"
-                       target="_blank">View Project</a>
-                </article>
+    <!-- Project Filters -->
+    <div class="project-filters">
 
-                <article class="project-card">
-                    <h3>Personal Portfolio</h3>
-                    <p>
-                        My personal portfolio showcasing my
-                        technical skills, projects and journey
-                        as a software developer.
-                    </p>
-                    <a href="#">View Project</a>
-                </article>
+        <button class="filter-btn active"
+                data-filter="All">All</button>
 
-            </div>
-        </section>
+        <button class="filter-btn"
+                data-filter="HTML/CSS">HTML/CSS</button>
+
+        <button class="filter-btn"
+                data-filter="JavaScript">JavaScript</button>
+
+        <button class="filter-btn"
+                data-filter="Python">Python</button>
+
+    </div>
+
+    <!-- JavaScript will generate project cards here -->
+    <div class="project-container" id="project-container">
+
+    </div>
+
+</section>
+
 
         <!-- Contact Section -->
         <section id="contact">
@@ -112,6 +120,6 @@
     <footer>
         <p>&copy; 2026 Kennedy Mafabi. All rights reserved.</p>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
