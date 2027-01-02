@@ -415,3 +415,81 @@ footer {
         padding: 8px 14px;
     }
 }
+
+:root {
+    --primary-color: #4d148b;
+    --secondary-color: #a8196f;
+
+    --background-color: #fafafc;
+    --card-color: #ffffff;
+    --section-bg: #f0edf5;
+
+    --text-color: #202033;
+    --muted-color: #666678;
+
+    --border-color: #e2dce9;
+    --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+/* DARK MODE */
+
+body.dark {
+    --background-color: #11111d;
+    --card-color: #1c1c2c;
+    --section-bg: #171725;
+
+    --text-color: #f5f5fa;
+    --muted-color: #c5c5d5;
+
+    --border-color: #35354b;
+    --shadow-color: rgba(0, 0, 0, 0.25);
+}
+
+/* Apply theme variables */
+
+body {
+    background: var(--background-color);
+    color: var(--text-color);
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+header,
+footer {
+    background: var(--card-color);
+}
+
+#projects,
+#github-projects {
+    background: var(--section-bg);
+}
+
+.project-card {
+    background: var(--card-color);
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+
+    box-shadow:
+        0 5px 20px var(--shadow-color);
+}
+
+.project-card p {
+    color: var(--muted-color);
+}
+
+.theme-toggle {
+    padding: 9px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+    background: var(--card-color);
+    color: var(--text-color);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+    border-color: var(--primary-color);
+}
